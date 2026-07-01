@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dorien Converter</title>
+  <link rel="stylesheet" href="./src/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <p class="eyebrow">Dorien Converter</p>
+      <h1>Convert units and currencies without spreadsheet fog.</h1>
+    </header>
+    <section class="converter">
+      <div class="tabs" role="tablist">
+        <button class="active" data-category="length">Length</button>
+        <button data-category="weight">Weight</button>
+        <button data-category="temperature">Temp</button>
+        <button data-category="time">Time</button>
+        <button data-category="currency">Currency</button>
+      </div>
+      <div class="controls">
+        <label>Amount<input id="amount" type="number" value="1" step="any"></label>
+        <label>From<select id="fromUnit"></select></label>
+        <button id="swap" title="Swap units">⇄</button>
+        <label>To<select id="toUnit"></select></label>
+      </div>
+      <output id="result" class="result">1</output>
+      <p id="status" class="status"></p>
+    </section>
+  </main>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
